@@ -1,0 +1,8 @@
+# Downloaded model weights
+models/
+
+# Generated images
+outputs/
+
+# Upstream stable-diffusion.cpp checkout and build artifacts
+stable-diffusion.cpp/
