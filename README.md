@@ -57,8 +57,9 @@ image-generation/
 
 ## Model Notes & Licensing
 
+- **Repository license:** The scripts and documentation in this repository are released into the public domain under [The Unlicense](LICENSE).
 - **Qwen-Image-2.1 Turbo** runs in **8 steps** with `--sigmas qwen-image-2.1-turbo --cfg-scale 1.0 --sampling-method euler` (~35–40s total for 1024×1024 on Radeon 8060S).
-- **License:** Qwen-Image-2.1 weights are under the **Qwen Research License** (non-commercial). For Apache 2.0 commercial-friendly alternatives supported by the same `sd-cli` binary, see `stable-diffusion.cpp/docs/models/` (e.g., **Z-Image-Turbo** or **FLUX.2 Klein 4B**).
+- **Model weights license:** Qwen-Image-2.1 weights are under the **Qwen Research License** (non-commercial). For Apache 2.0 commercial-friendly alternatives supported by the same `sd-cli` binary, see `stable-diffusion.cpp/docs/models/` (e.g., **Z-Image-Turbo** or **FLUX.2 Klein 4B**).
 - **VAE compatibility:** Always use `qwen_image_2.1_vae_bf16.safetensors` with Qwen-Image-2.1; older Qwen-Image / Wan VAEs are not interchangeable.
 
 ## Updating & Rebuilding `stable-diffusion.cpp`
